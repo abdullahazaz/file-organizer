@@ -1,0 +1,5 @@
+[!] ALERT: Disk usage at 82% exceeds threshold of 80%
+
+[+] Files > 100MB in ./scan_target:
+./scan_target/backup.zip 120M
+./scan_target/video.mp4 250M
